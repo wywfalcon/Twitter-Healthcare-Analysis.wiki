@@ -1,9 +1,11 @@
 High Level Project Goals
+
 Part 1) Identify a Tweet as Medical or Non-Medical
 
 To be continued…
 
 Current set of Ideas
+
 1) Medical API’s - Look at some of the available Medical related web APIs that are out there. These would provide a wealth or terms, conditions, medications, etc that could be used to classify data as Medical vs Non-Medical.
 
 http://www.nlm.nih.gov/api/
