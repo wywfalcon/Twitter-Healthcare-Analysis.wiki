@@ -1,5 +1,0 @@
-Number	Task	Sub Task	Task Description	Contributors	Completion	Estimated Time
-1.1	Medical API's	Explore	Explore the Medical API's and document relevant API's for the Project		0%	1 Week
-1.2	Medical API's	Implement	Implement the API		0%	1 Week
-2	Hashtags		Extract all tweets realted to medical hashtags @ symplur.com	Pratik	0%	1 Day
-3.1	Co-occurence Analysis for detection of medical Tweets	Multiple Sub Tasks…More to follow	The Data Science Approach for detection of Medical Tweets		0%	1 Week
