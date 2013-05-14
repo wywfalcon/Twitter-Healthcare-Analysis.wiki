@@ -21,3 +21,5 @@ Sagar Khanna	Noida,UP,India	IST (GMT +0530hrs)	waves_sagar@yahoo.com	Data Scienc
 Liyuan Xu	Tokyo,Japan	JST(GMT + 0900 hr)	liyuan9988@gmail.com		Undergraduate student
 
 Madhavi	Portland, OR	PST (GMT - 0700 hrs)	wmadhavi@gmail.com		clinical informaticist
+
+Parija Parekh  India  GMT + 5:30  parija.Parekh@gmail.com  Software Engineering
