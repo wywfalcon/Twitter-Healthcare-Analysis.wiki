@@ -12,9 +12,9 @@ Sandy Ng	San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com	biomedical engi
 
 Martina Pugliese	Rome, Italy	CEST (GMT + 1 hour but with summer time)	m.letitbe@gmail.com		PhD student(Physics)
 
-Lakshmi Baskar	Santa Clara, CA, USA	PST (GMT - 0700 hrs)	lakshmibaskar@gmail.com	medical informatics	Post Doctoral researcher
+Lakshmi Baskar	Santa Clara, CA, USA	PST (GMT - 0700 hrs)	lakshmibaskar@gmail.com	Post Doctoral researcher
 
-Longbo Qiao	Campbell,CA	PST (GMT - 0700 hrs)	otwick@gmail.com	coding	Software Engineer
+Longbo Qiao	Campbell,CA	PST (GMT - 0700 hrs)	otwick@gmail.com	Software Engineer
 
 Sagar Khanna	Noida,UP,India	IST (GMT +0530hrs)	waves_sagar@yahoo.com	Data Science, Analytics	Software Engineer
 
