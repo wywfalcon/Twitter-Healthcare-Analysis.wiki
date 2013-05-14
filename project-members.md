@@ -1,14 +1,14 @@
-Pratik Mehta	Mountain View, CA, USA	PST (GMT - 0700 hrs)	pratik008@gmail.com	Machine Learning, Big Data, Data Science	Software Engineer
+Pratik Mehta	Mountain View, CA, USA	PST (GMT - 0700 hrs)	pratik008@gmail.com	Software Engineer
 
-Nabin Sharma	Providence, RI, USA	EST (GMT – 0400 hrs)	nabin.s.sharma@gmail.com	Data Science, Programming, DSP	Software Developer
+Nabin Sharma	Providence, RI, USA	EST (GMT – 0400 hrs)	nabin.s.sharma@gmail.com	Software Developer
 
-Daniel Maurath	San Francisco, CA	PST (GMT - 0700 hrs)	dmaurath@gmail.com	Big Data, Predictive Analytics, Worforce Science	Graduate Student in I/O Psychology
+Daniel Maurath	San Francisco, CA	PST (GMT - 0700 hrs)	dmaurath@gmail.com	Graduate Student in I/O Psychology
 
-Joon Lee	San Jose, CA	PST (GMT - 0700 hrs)	ljshope@stanford.kr	Machine Learning, Big Data, Data Science	
+Joon Lee	San Jose, CA	PST (GMT - 0700 hrs)	eulerlee@naver.com      Engineer
 
 James Winquist	Seattle, WA	PST (GMT - 0700 hrs)	jawinquist@gmail.com		Game Developer
 
-Sandy Ng	San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com		biomedical engineer
+Sandy Ng	San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com	biomedical engineer
 
 Martina Pugliese	Rome, Italy	CEST (GMT + 1 hour but with summer time)	m.letitbe@gmail.com		PhD student(Physics)
 
