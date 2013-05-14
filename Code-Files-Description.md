@@ -1,7 +1,9 @@
 **Python Files**
 
 Tweepy.py - Twitter Streaming written for extracting live tweets related to some predefined words. (Example 'medical', 'hospital' etc.)
+
 Tweepy_Hashtags_1.py - Modifciation of Tweepy to include 400 Hashtags from Symplur
+
 Tweepy_Hashtags_2.py - Modifciation of Tweepy to include 400 more Hashtags from Symplur
 
 
