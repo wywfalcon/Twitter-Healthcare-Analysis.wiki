@@ -1,1 +1,1 @@
-Welcome to the HealthCare_Twitter_Analysis wiki!
+Welcome to the Healthcare Twitter Analysis wiki. Check out the documentation on the pages. 
