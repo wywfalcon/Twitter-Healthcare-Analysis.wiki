@@ -1,0 +1,12 @@
+Pratik Mehta	Mountain View, CA, USA	PST (GMT - 0700 hrs)	pratik008@gmail.com	Machine Learning, Big Data, Data Science	Software Engineer
+Nabin Sharma	Providence, RI, USA	EST (GMT – 0400 hrs)	nabin.s.sharma@gmail.com	Data Science, Programming, DSP	Software Developer
+Daniel Maurath	San Francisco, CA	PST (GMT - 0700 hrs)	dmaurath@gmail.com	Big Data, Predictive Analytics, Worforce Science	Graduate Student in I/O Psychology
+Joon Lee	San Jose, CA	PST (GMT - 0700 hrs)	ljshope@stanford.kr	Machine Learning, Big Data, Data Science	
+James Winquist	Seattle, WA	PST (GMT - 0700 hrs)	jawinquist@gmail.com		Game Developer
+Sandy Ng	San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com		biomedical engineer
+Martina Pugliese	Rome, Italy	CEST (GMT + 1 hour but with summer time)	m.letitbe@gmail.com		PhD student(Physics)
+Lakshmi Baskar	Santa Clara, CA, USA	PST (GMT - 0700 hrs)	lakshmibaskar@gmail.com	medical informatics	Post Doctoral researcher
+Longbo Qiao	Campbell,CA	PST (GMT - 0700 hrs)	otwick@gmail.com	coding	Software Engineer
+Sagar Khanna	Noida,UP,India	IST (GMT +0530hrs)	waves_sagar@yahoo.com	Data Science, Analytics	Software Engineer
+Liyuan Xu	Tokyo,Japan	JST(GMT + 0900 hr)	liyuan9988@gmail.com		Undergraduate student
+Madhavi	Portland, OR	PST (GMT - 0700 hrs)	wmadhavi@gmail.com		clinical informaticist
