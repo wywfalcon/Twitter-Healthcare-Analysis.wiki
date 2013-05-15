@@ -43,3 +43,5 @@ Marielle Lange	(widged)		Wellington, New Zealand			Freelance developer
 Rakesh Mohan	(ramotheonly)					
 
 Austin Luki Mueke	(amueke)		Nairobi, Kenya		amueke@gmail.com	medical statistics and computer science
+
+Darren Lin	(dlin17)		Canada		darrenlin17@gmail.com	Canadian government analyst in life science
