@@ -37,3 +37,5 @@ Madhavi Bharadwaj
 Rong Zhao	Phoeniz,AZ	MT	rongzhao@email.arizona.edu	graduate student
 
 Jian Dong	Vancouver,Canada	PST (GMT - 0700 hrs)	dongjian@hotmail.com	Database Architect/Developer
+
+Marielle Lange	Wellington, New Zealand			Freelance developer
