@@ -1,41 +1,45 @@
-Pratik Mehta	Mountain View, CA, USA	PST (GMT - 0700 hrs)	pratik008@gmail.com	Software Engineer
+Name	Github	trello	Current City / Country of Residence	Time Zone	Preferred Contact Email	Profession
 
-Nabin Sharma	Providence, RI, USA	EST (GMT – 0400 hrs)	nabin.s.sharma@gmail.com	Software Developer
+Pratik Mehta	pratik008		Mountain View, CA, USA	PST (GMT - 0700 hrs)	pratik008@gmail.com	Software Engineer
 
-Daniel Maurath	San Francisco, CA	PST (GMT - 0700 hrs)	dmaurath@gmail.com	Graduate Student in I/O Psychology
+Nabin Sharma	nssh		Providence, RI, USA	EST (GMT – 0400 hrs)	nabin.s.sharma@gmail.com	Software Developer
 
-Joon Lee	San Jose, CA	PST (GMT - 0700 hrs)	eulerlee@naver.com      Engineer
+Daniel Maurath	dmaurath		San Francisco, CA	PST (GMT - 0700 hrs)	dmaurath@gmail.com	Graduate Student in I/O Psychology
 
-James Winquist	Seattle, WA	PST (GMT - 0700 hrs)	jawinquist@gmail.com		Game Developer
+Joon Lee	JoonL		San Jose, CA	PST (GMT - 0700 hrs)	eulerlee@naver.com	Engineer
 
-Sandy Ng	San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com	biomedical engineer
+James Winquist	jimwinquist		Seattle, WA	PST (GMT - 0700 hrs)	jawinquist@gmail.com	Game Developer
 
-Martina Pugliese	Rome, Italy	CEST (GMT + 1 hour but with summer time)	m.letitbe@gmail.com		PhD student(Physics)
+Sandy Ng	sng321		San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com	biomedical engineer
 
-Lakshmi Baskar	Santa Clara, CA, USA	PST (GMT - 0700 hrs)	lakshmibaskar@gmail.com	Post Doctoral researcher
+Martina Pugliese	martinapugliese		Rome, Italy	CEST (GMT + 1 hour but with summer time)	m.letitbe@gmail.com	PhD student(Physics)
 
-Longbo Qiao	Campbell,CA	PST (GMT - 0700 hrs)	otwick@gmail.com	Software Engineer
+Lakshmi Baskar	LakshmiDheviBaskar		Santa Clara, CA, USA	PST (GMT - 0700 hrs)	lakshmibaskar@gmail.com	Post Doctoral researcher
 
-Sagar Khanna	Noida,UP,India	IST (GMT +0530hrs)	waves_sagar@yahoo.com	Data Science, Analytics	Software Engineer
+Longbo Qiao	sparkroar		Campbell,CA	PST (GMT - 0700 hrs)	otwick@gmail.com	Software Engineer
 
-Liyuan Xu	Tokyo,Japan	JST(GMT + 0900 hr)	liyuan9988@gmail.com		Undergraduate student
+Sagar Khanna	sagarkhanna		Noida,UP,India	IST (GMT +0530hrs)	waves_sagar@yahoo.com	Software Engineer
 
-Madhavi	Portland, OR	PST (GMT - 0700 hrs)	wmadhavi@gmail.com		clinical informaticist
+Liyuan Xu	liyuan9988		Tokyo,Japan	JST(GMT + 0900 hr)	liyuan9988@gmail.com	Undergraduate student
 
-Parija Parekh  India  GMT + 5:30  parija.Parekh@gmail.com  Software Engineering
+Madhavi Bharadwaj	wmadhavi		Portland, OR	PST (GMT - 0700 hrs)	wmadhavi@gmail.com	clinical informaticist
 
-Adrish Sannyasi	Washington, DC	EST (GMT – 0400 hrs)	adrish.sannyasi@gmail.com	Data Analytics Software Architect
+Parija Parekh	parijaparekh		India	GMT + 5:30	parija.Parekh@gmail.com	Software Engineer
 
-Lorren Kay	East coast	EST (GMT – 0400 hrs)	lorrenk@gmail.com	Software Engineer
+Adrish Sannyasi	adrish		Washington, DC	EST (GMT – 0400 hrs)	adrish.sannyasi@gmail.com	Data Analytics Software Architect
 
-Renu	Cupertino,CA	PST (GMT - 0700 hrs)	rensrini@gmail.com	
+Lorren Kay	lorren963		Cherry Hill, NJ	EST (GMT – 0400 hrs)	lorrenk@gmail.com	Software Engineer
 
-Tapan Thakur	San Jose, CA	PST (GMT - 0700 hrs)	thakur.tpn@gmail.com	
+Renu	rsrinivas		Cupertino,CA	PST (GMT - 0700 hrs)	rensrini@gmail.com	
 
-Madhavi Bharadwaj				
+Tapan Thakur	tthakur		San Jose, CA	PST (GMT - 0700 hrs)	thakur.tpn@gmail.com	healthcare 
 
-Rong Zhao	Phoeniz,AZ	MT	rongzhao@email.arizona.edu	graduate student
+Rong Zhao	rongzhao		Phoeniz,AZ	MT	rongzhao@email.arizona.edu	graduate student
 
-Jian Dong	Vancouver,Canada	PST (GMT - 0700 hrs)	dongjian@hotmail.com	Database Architect/Developer
+Jian Dong	Dong-Jian		Vancouver,Canada	PST (GMT - 0700 hrs)	dongjian@hotmail.com	Database Architect/Developer
 
-Marielle Lange	Wellington, New Zealand			Freelance developer
+Marielle Lange	widged		Wellington, New Zealand			Freelance developer
+
+Rakesh Mohan	ramotheonly					
+
+Austin Luki Mueke	amueke		Nairobi, Kenya		amueke@gmail.com	medical statistics and computer science
