@@ -25,3 +25,15 @@ Madhavi	Portland, OR	PST (GMT - 0700 hrs)	wmadhavi@gmail.com		clinical informati
 Parija Parekh  India  GMT + 5:30  parija.Parekh@gmail.com  Software Engineering
 
 Adrish Sannyasi	Washington, DC	EST (GMT – 0400 hrs)	adrish.sannyasi@gmail.com	Data Analytics Software Architect
+
+Lorren Kay	East coast	EST (GMT – 0400 hrs)	lorrenk@gmail.com	Software Engineer
+
+Renu	Cupertino,CA	PST (GMT - 0700 hrs)	rensrini@gmail.com	
+
+Tapan Thakur	San Jose, CA	PST (GMT - 0700 hrs)	thakur.tpn@gmail.com	
+
+Madhavi Bharadwaj				
+
+Rong Zhao	Phoeniz,AZ	MT	rongzhao@email.arizona.edu	graduate student
+
+Jian Dong	Vancouver,Canada	PST (GMT - 0700 hrs)	dongjian@hotmail.com	Database Architect/Developer
