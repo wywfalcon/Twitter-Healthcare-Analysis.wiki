@@ -11,6 +11,13 @@ Hashtag2_results.txt - Deprecated output from now obsolete script Tweepy_Hashtag
 (Lets plan not to dump output text files to git repo, may be google drive or dropbox?)
 
 
+### Data folder
+Please upload all files of tweets in data folder with proper name. 
+naming: hashtags-from(hhmmssmonthday)-to-myname.txt
+(e.g. hashtags-033546may15-041200may15-joon.txt)
+naming: mword-from(hhmmssmonthday)-to-myname.txt
+(e.g. mword-033546may15-041200may15-joon.txt)
+
 ### Others
 
 config_template.json - Template for config.json, required to run Tweepy*.py
