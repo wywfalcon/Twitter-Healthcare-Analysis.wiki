@@ -11,7 +11,7 @@
 4)	We need a collaboration tool for continued and focused discussions – Couple of members suggested 
 using Trello. Its extremely simple to use, and a great collaboration tool. 
 
-5)	Moving forward, we will move all our discussions to Trello. 
+5)	Moving forward, we will move all our discussions to Trello. ( https://trello.com )
 
 
 ### Conference Call
