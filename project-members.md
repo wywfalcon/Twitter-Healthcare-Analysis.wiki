@@ -23,3 +23,5 @@ Liyuan Xu	Tokyo,Japan	JST(GMT + 0900 hr)	liyuan9988@gmail.com		Undergraduate stu
 Madhavi	Portland, OR	PST (GMT - 0700 hrs)	wmadhavi@gmail.com		clinical informaticist
 
 Parija Parekh  India  GMT + 5:30  parija.Parekh@gmail.com  Software Engineering
+
+Adrish Sannyasi	Washington, DC	EST (GMT – 0400 hrs)	adrish.sannyasi@gmail.com	Data Analytics Software Architect
