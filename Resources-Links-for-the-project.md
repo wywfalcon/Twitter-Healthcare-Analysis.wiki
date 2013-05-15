@@ -1,1 +1,1 @@
-Please add all resources/links for the project in this page
+This page is for all resources/links for the project.
