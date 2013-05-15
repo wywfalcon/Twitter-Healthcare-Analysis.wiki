@@ -48,4 +48,4 @@ using Trello. Its extremely simple to use, and a great collaboration tool.
 
 ### Action Item :
 
-1) Create a Trello Id and add your Trello Id to the Members List on the Wiki. I will add all of you to the Trello Project Forum. (trello.com)
+1) Create a Trello Id and add your Trello Id to the Members List on the Wiki. I will add all of you to the Trello Project Forum. ( http://trello.com )
