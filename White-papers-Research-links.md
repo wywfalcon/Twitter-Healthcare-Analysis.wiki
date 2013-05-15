@@ -1,1 +1,1 @@
-This is the page for any white papers or research links for helping our project.
+This is the page for any white papers or research links helping our project.
