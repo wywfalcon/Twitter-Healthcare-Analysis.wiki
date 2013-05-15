@@ -16,7 +16,7 @@ using Trello. Its extremely simple to use, and a great collaboration tool.
 
 ### Conference Call
 
-1)	We will have a **conference call on Saturday, 9AM PST (- 07:00 GMT)** for everyone who could not make it to the call on Tuesday / Wednesday. (All members are invited ofcourse)
+1)	We will have a **conference call on Saturday, 9AM PDT (-07:00 GMT)** for everyone who could not make it to the call on Tuesday / Wednesday. (All members are invited ofcourse)
 
 
 ### Task 0 : Collecting data for Medical Tweets Analysis
@@ -45,3 +45,7 @@ using Trello. Its extremely simple to use, and a great collaboration tool.
 1)	Many ideas / Many application areas – We need to define collectively what challenge we should try to solve, and what should be our direct next steps. Can’t solve everything. 
 
 2)	Let’s share relevant material, whitepapers, Research and if possible compliment it with a summary and how we can utilize that information to this project. 
+
+### Action Item :
+
+1) Create a Trello Id and add your Trello Id to the Members List on the Wiki. I will add all of you to the Trello Project Forum.
