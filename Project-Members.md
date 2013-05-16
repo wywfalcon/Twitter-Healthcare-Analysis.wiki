@@ -45,3 +45,5 @@ Rakesh Mohan	(ramotheonly)
 Austin Luki Mueke	(amueke)		Nairobi, Kenya		amueke@gmail.com	medical statistics and computer science
 
 Darren Lin	(dlin17)		Canada		darrenlin17@gmail.com	Canadian government analyst in life science
+
+Liang Tao	(benuofi)		Champaign,IL	CDT(GMT -0500hrs)	taoliang0227@gmail.com	student
