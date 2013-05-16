@@ -1,4 +1,4 @@
-Name	(Github)**(trello id)**	Current City / Country of Residence	Time Zone	Preferred Contact Email	Profession
+Name	(Github) **(trello id)**	 Current City / Country of Residence	Time Zone	Preferred Contact Email	Profession
 
 Pratik Mehta	(pratik008) **(pratikmehta8)**		Mountain View, CA, USA	PST (GMT - 0700 hrs)	pratik008@gmail.com	Software Engineer
 
