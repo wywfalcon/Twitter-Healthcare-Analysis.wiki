@@ -48,9 +48,9 @@ Darren Lin	(dlin17)		Canada		darrenlin17@gmail.com	Canadian government analyst i
 
 Liang Tao	(benuofi)		Champaign,IL	CDT(GMT -0500hrs)	taoliang0227@gmail.com	student
 
-Chenchal Subraveti	chenchals				chenchals@gmail.com	Software Engineer, biophysicst, neuro scientist
+Chenchal Subraveti	(chenchals)				chenchals@gmail.com	Software Engineer, biophysicst, neuro scientist
 
-Stephen Lee	stephenLee		Da Lian,China	CST(GMT + 0800 hrs)	lxd.dlut@gmail.com	graduate student in computer science
+Stephen Lee	(stephenLee)		Da Lian,China	CST(GMT + 0800 hrs)	lxd.dlut@gmail.com	graduate student in computer science
 
 Son Nghiem					hongson.nghiem@gmail.com	health economist
 
