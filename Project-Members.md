@@ -52,5 +52,6 @@ Chenchal Subraveti	(chenchals)				chenchals@gmail.com	Software Engineer, biophys
 
 Stephen Lee	(stephenLee)		Da Lian,China	CST(GMT + 0800 hrs)	lxd.dlut@gmail.com	graduate student in computer science
 
-Son Nghiem					hongson.nghiem@gmail.com	health economist
+Son Nghiem   (hongsonnghiem)  Brisbane, Australia UTC+10:00					hongson.nghiem@gmail.com	health economist
 
+Kratik Malladi	ktik				kartik.malladi@gmail.com	Software Engineer
