@@ -1,7 +1,9 @@
 This is the page for any white papers or research links helping our project.
-- Found this from the Forum: mapping malaria
+- From the class Forum: mapping malaria
 http://www.technologyreview.com/featuredstory/513721/big-data-from-cheap-phones/
-**Here are some papers:**
+
+**Some research papers:**
+
 -Bilge, U.; Bozkurt, S.; Yolcular, B. O. & Ozel, D. **Can social web help to detect influenza related illnesses in Turkey**? _Stud Health Technol Inform_, Department of Biostatistics and Medical Informatics, Faculty of Medicine, Akdeniz University, Antalya, Turkey. ubilge@akdeniz.edu.tr, 2012, 174, 100-104  
 
 **Abstract**: In this study, a content analysis of Twitter is carried out to determine the frequency of tweets mentioning influenza like illnesses (swine flu, cold etc.) and results have been compared with news articles, Google search trends and national health statistics in Turkey. Between 1st January 2009 and 31st December 2010, over 4,165 influenza-related Turkish posts on Twitter and 10,000 news articles in three leading Turkish newspaper websites containing influenza related keywords have been analyzed. No strong correlation has been found between influenza related online data and the real world records. Although there is no significant relationship, this study shows that there is a huge amount of data can be harvested from the social web applications such as Twitter.
