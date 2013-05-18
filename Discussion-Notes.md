@@ -39,6 +39,12 @@ using Trello. Its extremely simple to use, and a great collaboration tool.
 
 4)	Find flu / disease trends using twitter.
 
+_Using past twits_
+
+5)      The impacts of the Boston bombing emergencies departments waiting times/service qualities 
+
+6)      Rating/approval/confidence at the announcement of "ObamaCare"
+
 
 ### Finally :
 
