@@ -22,7 +22,6 @@ http://blog.programmableweb.com/2012/05/16/72-medical-apis-avvo-national-library
 4) **The Data Science Approach**
 An approach to create a "dictionary of medical terms in tweets" would be to pick some obvious words ("doctor", "hospital", "nurse", "wound", "sick"...) as start, then check what are the most popular nontrivial words that co-occur in tweets with those, and then add them to the library and iterate until the tweets start being "clearly" nonmedical. 
 
-
 **Essentially** :- Do some statistics to find out how much each of these terms predicts whether a tweet is medical or not in a training set, and then in a test set. Co-occurrence algorithm similar to usage in Bio-informatics )
 
 
