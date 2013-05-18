@@ -8,7 +8,7 @@ Daniel Maurath	(dmaurath)		San Francisco, CA	PST (GMT - 0700 hrs)	dmaurath@gmail
 
 Joon Lee	(JoonL)		San Jose, CA	PST (GMT - 0700 hrs)	eulerlee@naver.com	Engineer
 
-James Winquist	(jimwinquist)		Seattle, WA	PST (GMT - 0700 hrs)	jawinquist@gmail.com	Game Developer
+James Winquist	(jimwinquist) **(jimwinquist)**		Seattle, WA	PST (GMT - 0700 hrs)	jawinquist@gmail.com	Game Developer
 
 Sandy Ng	(sng321)		San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com	biomedical engineer
 
