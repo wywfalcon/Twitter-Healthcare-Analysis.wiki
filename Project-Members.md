@@ -12,7 +12,7 @@ James Winquist	(jimwinquist) **(jimwinquist)**		Seattle, WA	PST (GMT - 0700 hrs)
 
 Sandy Ng	(sng321)		San Francisco, CA	PST (GMT - 0700 hrs)	sng321@gmail.com	biomedical engineer
 
-Martina Pugliese	(martinapugliese)		Rome, Italy	CEST (GMT + 1 hour but with summer time)	m.letitbe@gmail.com	PhD student(Physics)
+Martina Pugliese	(martinapugliese) **(martinapugliese)**		Rome, Italy	CEST (GMT + 1 hour but with summer time)	m.letitbe@gmail.com	PhD student(Physics)
 
 Lakshmi Baskar	(LakshmiDheviBaskar)		Santa Clara, CA, USA	PST (GMT - 0700 hrs)	lakshmibaskar@gmail.com	Post Doctoral researcher
 
@@ -30,7 +30,7 @@ Adrish Sannyasi	(adrish)		Washington, DC	EST (GMT – 0400 hrs)	adrish.sannyasi@
 
 Lorren Kay	(lorren963)		Cherry Hill, NJ	EST (GMT – 0400 hrs)	lorrenk@gmail.com	Software Engineer
 
-Renu	(rsrinivas)		Cupertino,CA	PST (GMT - 0700 hrs)	rensrini@gmail.com	
+Renu	(rsrinivas) **(rensrini@gmail.com)**		Cupertino,CA	PST (GMT - 0700 hrs)	rensrini@gmail.com	
 
 Tapan Thakur	(tthakur) **(tapanthakur)**		San Jose, CA	PST (GMT - 0700 hrs)	thakur.tpn@gmail.com	healthcare 
 
@@ -42,7 +42,7 @@ Marielle Lange	(widged)		Wellington, New Zealand			Freelance developer
 
 Rakesh Mohan	(ramotheonly)					
 
-Austin Luki Mueke	(amueke)		Nairobi, Kenya		amueke@gmail.com	medical statistics and computer science
+Austin Luki Mueke	(amueke) **(austinmueke)**		Nairobi, Kenya		amueke@gmail.com	medical statistics and computer science
 
 Darren Lin	(dlin17)		Canada		darrenlin17@gmail.com	Canadian government analyst in life science
 
@@ -55,3 +55,6 @@ Stephen Lee	(stephenLee)		Da Lian,China	CST(GMT + 0800 hrs)	lxd.dlut@gmail.com	g
 Son Nghiem   (hongsonnghiem) **(sonnghiem)**  Brisbane, Australia GMT+10:00					hongson.nghiem@gmail.com	health economist
 
 Kratik Malladi	ktik				kartik.malladi@gmail.com	Software Engineer
+
+shivprakash swami   shivswami   **(shivswami)**  Pune, India  IST(GMT + 05:30)  shivswami@gmail.com  Software Solution Architect
+ 
