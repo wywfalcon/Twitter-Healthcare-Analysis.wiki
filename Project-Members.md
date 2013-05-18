@@ -32,7 +32,7 @@ Lorren Kay	(lorren963)		Cherry Hill, NJ	EST (GMT – 0400 hrs)	lorrenk@gmail.com
 
 Renu	(rsrinivas)		Cupertino,CA	PST (GMT - 0700 hrs)	rensrini@gmail.com	
 
-Tapan Thakur	(tthakur)		San Jose, CA	PST (GMT - 0700 hrs)	thakur.tpn@gmail.com	healthcare 
+Tapan Thakur	(tthakur) (tapanthakur)		San Jose, CA	PST (GMT - 0700 hrs)	thakur.tpn@gmail.com	healthcare 
 
 Rong Zhao	(rongzhao)	rong_zhao	Phoenix, AZ	MT	rongzhao@email.arizona.edu	graduate student
 
