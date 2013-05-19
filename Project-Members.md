@@ -6,7 +6,7 @@ Nabin Sharma	(nssh)		Providence, RI, USA	EST (GMT – 0400 hrs)	nabin.s.sharma@g
 
 Daniel Maurath	(dmaurath)		San Francisco, CA	PST (GMT - 0700 hrs)	dmaurath@gmail.com	Graduate Student in I/O Psychology
 
-Joon Lee	(JoonL)		San Jose, CA	PST (GMT - 0700 hrs)	eulerlee@naver.com	Engineer
+Joon Lee	(JoonL)	**(Joon8)**	San Jose, CA	PST (GMT - 0700 hrs)	eulerlee@naver.com	Engineer
 
 James Winquist	(jimwinquist) **(jimwinquist)**		Seattle, WA	PST (GMT - 0700 hrs)	jawinquist@gmail.com	Game Developer
 
