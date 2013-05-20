@@ -20,7 +20,7 @@ Longbo Qiao	(sparkroar)		Campbell,CA	PST (GMT - 0700 hrs)	otwick@gmail.com	Softw
 
 Sagar Khanna	(sagarkhanna)		Noida,UP,India	IST (GMT +0530hrs)	waves_sagar@yahoo.com	Software Engineer
 
-Liyuan Xu	(liyuan9988)		Tokyo,Japan	JST(GMT + 0900 hr)	liyuan9988@gmail.com	Undergraduate student
+Liyuan Xu	(liyuan9988) **(liyuan9988)**		Tokyo,Japan	JST(GMT + 0900 hrs)	liyuan9988@gmail.com	Undergraduate student
 
 Madhavi Bharadwaj	(wmadhavi)		Portland, OR	PST (GMT - 0700 hrs)	wmadhavi@gmail.com	clinical informaticist
 
