@@ -61,4 +61,6 @@ shivprakash swami   shivswami   **(shivswami)**  Pune, India  IST(GMT + 05:30)  
  Scott McAhren	web80863	**(scottmcahren)**	Indianapolis, USA	eastern	scott.mcahren@gmail.com	research scientist
 
 Hugo Toledo	hugotoledo	**(hugotoledo)**			hugotoledo@gmail.com	"Business Intelligence Architect and CTO Chateaux Software
+
+Omkar Vedpathak	omkarv 	**(omkarv)** 	UK	UK Time(GMT + 0100 hrs)	omkarv@gmail.com	Research (Electronics & Software) Engineer at Jaguar Land Rover
 "
