@@ -12,7 +12,7 @@ We will write down ideas / algorithms / techniques that we want to Implement. We
 All questions technical / non technical can be posted here and someone will help you out.
 
 
-Google Drive : For sharing all data
+**Google Drive :** For sharing all data
 
 
 **Github :** All Source Code will be placed here.
