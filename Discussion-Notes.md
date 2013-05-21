@@ -1,3 +1,82 @@
+## Discussion Notes : 5/18/2013
+
+### Collaboration :
+
+
+Trello : This will be our main collaboration forum. Do create an Id at https://trello.com/ if you have not created one already. Email me your Id to be added onto this forum. Tune into this forum on a regular basis. 
+
+
+We will write down ideas / algorithms / techniques that we want to Implement. We will then break it down into tasks following which, members can pick up tasks out here to work on.
+
+
+All questions technical / non technical can be posted here and someone will help you out.
+
+
+Google Drive : For sharing all data
+
+
+Github : All Source Code will be placed here.
+
+
+Github Wiki : All Documentation (Individual and Group). Do contribute towards building a strong repository of resources. 
+
+
+Weekly Conference : We will continue our weekly conference, on Tuesday / Wednesday via Google Hangout. Weekend conference on Saturday via Webex. 
+
+
+This is the main forum where we cross-pollinate ideas, break them down into workable tasks and figure out which direction to move in. 
+
+
+**I encourage everyone tuned into this project to attend these meetings**. As we are all geographically dispersed, the success of this project will depend on meaningful / efficient collaboration. 
+
+
+
+### Discussion Points :
+
+1) Data extraction - Current approach - Consider tweets with certain medical hashtags and common words like ‘Medical’, ‘Doctor’ etc. and build an algorithm to extract meaningful tweets based on our learning of these tweets.
+
+
+Another suggested approach - Stream all 1% live tweets and then create an algorithm to extract Medical Tweets. Advantages, data collection is quicker and many medical tweets that we may otherwise miss due to our strong filtering criteria may now be possible to find. 
+
+
+Both techniques have their pros and cons. For now, we will go ahead with both these strategies in mind. 
+
+
+2) Research - Will need a team to research the available algorithms / research work that we can utilize to solve some of the challenges on this project. Researching these topics may give us more ideas on how to move forward. Document the research findings and present them during the weekly conference so we can decide the immediate implementation steps. 
+
+
+
+3) Collaboration between members from different professional background. 
+
+The strength of this project lies in the variety of professional and research background of the team members. We should leverage this to solve the challenges on this project. 
+
+
+Try to complement all work with simple explanation (In case of code, I would add English Language Pseudo code so that non-programmers in ‘R’ for example would be able grasp it and use it).
+
+
+We can form micro-teams where each member plays out a different responsibility. For instance Joon and I, along with other programmers will work with analysts, researchers, modelers in bringing to life some algorithms and creating insights.
+
+
+
+4) Miscellaneous - 
+
+List of collaborators is almost complete. I will take it down from github now and share it via google docs.
+
+
+Future Events to be added to google Calendar
+
+
+
+### Action Items :
+
+Contribute to research on Wiki. Pick up tasks from Trello and list down your ideas and questions, so that they are open for discussion on this community.
+
+
+Do Run Tweepy* scripts in Python and Tweepy Analysis Scripts in R. (This will get you setup with the environment for future code). If you face any challenges, post at Trello.  
+
+
+
+
 ## Discussion Notes : 5/15/2013
 
 ### Collaboration
