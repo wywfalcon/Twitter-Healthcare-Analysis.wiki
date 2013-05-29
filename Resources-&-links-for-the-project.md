@@ -7,5 +7,5 @@ http://www.infochimps.com/collections/twitter-census
 http://hedonometer.org/index.html
 (I see people were happier during recession, interesting - Pratik)
 
-http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/index.html
 - Medicare Charge data by billing code submitted by Patrick Salazar
+http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/index.html
