@@ -1,3 +1,44 @@
+## Discussion Notes : 5/29/2013
+### Agenda :
+
+1. Analysis data set ready for some common words and medical hashtags.
+
+2. Classify Medical vs Non-Medical in progress. (Using clustering)
+
+3. Discuss algorithm, data science technique to approach the next goal.
+
+4. Discuss a technique to look at 1% live stream for Medical Information.
+
+
+### Ideas discussed :
+
+1. Spam filtering : We need to discard tweets related to marketing and spam. Mr. Hugo looking into this. Join him if this topic interests you.
+
+2. ICD-9 Codes : Could we potentially use these codes to filter out and classify relevant tweets. General consensus was that twitter users might not use such details.
+
+3. Medical API’s / Medical Dictionaries - Is there a simple dictionary / API which we could use to classify data. Tapan and Chenchal looking into this. Let them know if you come across something useful. (example : www.dictionaryapi.com)
+
+4. Correlation Analysis for common Diseases : Collect data for common disease terms like, Asthma, Flu, Cancer, COPD, Diabetes. (Pratik to do).
+
+Analyse this data and find correlated medical subjects. Sara and Patrick to work on this. Data set will be available by Saturday. Do join them and share your ideas on this analysis.
+
+5. Correlate sentiment findings to medical cost, waiting time etc by state / city. A useful resource could be : http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/index.html  
+
+
+### Announcements :
+
+1) Data Scientist (Sayali Kulkarni) who has worked on twitter feeds in the past to join us on this Saturday’s conference. Will give pointers for analysis.
+
+2) Meetup organized for Bay area Residents (at 900 E Hamilton Avenue, Campbell) to coincide with Saturday conference. Please RSVP
+
+3) Number of attendees limited to 25. Please RSVP
+
+### Action Item :
+Vote and discuss on Ideas at Trello. Sign up for tasks at Trello. 
+
+
+
+
 ## Discussion Notes : 5/25/2013
 ### Summary :
 
@@ -55,6 +96,9 @@ Medical Words Dictionary / Taxonomy :
 
 Action Items :
 Project is well underway. Lots of tasks described above needs input. Lookup tasks at Trello, and subscribe to tasks. Finally, a call for a short presentation during next weekend. 
+
+
+
 
 
 ## Discussion Notes : 5/22/2013
