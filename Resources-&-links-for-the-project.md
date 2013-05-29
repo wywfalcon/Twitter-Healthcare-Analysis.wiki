@@ -9,3 +9,13 @@ http://hedonometer.org/index.html
 
 - Medicare Charge data by billing code submitted by Patrick Salazar
 http://www.cms.gov/Research-Statistics-Data-and-Systems/Statistics-Trends-and-Reports/Medicare-Provider-Charge-Data/index.html
+
+
+- Twitter analysis using Association analysis
+http://wwwconference.org/www2011/proceeding/companion/p111.pdf
+- Comparative Study of Clustering Techniques for Short Text Documents
+http://bpavlyshenko.blogspot.in/
+- Identifying Symptom Groups from Emergency Department Presenting Complaint Free Text using SNOMED CT
+http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3243271/
+- Automatic Meaning Discovery Using Google
+http://homepages.cwi.nl/~paulv/papers/amdug.pdf
