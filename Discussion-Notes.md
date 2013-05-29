@@ -1,3 +1,88 @@
+## Conference Minutes (May 22nd):
+
+Attendees (Healthcare Twitter 1) : Lorren, Hugo, Rong, Tapan, Chenchal, Pratik
+
+Attendees (Healthcare Twitter 2): Lorren, Omkar, Kartik, Liang, Scott, Joon, Pratik
+
+　
+
+### Data Collection : Format decision.
+
+Step 1 - Collect entire tweet with all attributes in JSON format for
+
+a) Medical Hashtags
+
+b) Simple Medical Words
+
+c) 1% live streaming data for USA
+
+Step 2 - Run cleaning scripts (To be provided soon) to remove unuseful information and to convert the json file to a CSV file.
+
+Step 3 - Share this cleaned CSV data with only the required fields and ziped up via google drive for everyone to download and analyze.
+
+(If more fields are required in the future for analysis, we change the script in step 2 slightly and rerun step 2, 3 to share more fields for analysis)
+
+　
+
+### Classifying Medical vs Non Medical :
+
+1. Distinguish medical tweets based on medical terms used in the tweet: Make a dictionary of medical words / diseases / hospitals etc. Create a taxonomy of medical terms, potentially look for information through Medical API's.
+
+2. Directed graphs - Build a wordnet graph for Medicines, Medical words, Hospitals, Symptoms, drugs. Find relevant tweets using this graph. (Example - If two words close in the graph occur together, then the tweets are more medically relevant.)
+
+Challenges : Creating a graph of such medical information could be extremely challenging.
+
+Extension : Create a graph using the twitter data that we have collected, and some clusters will automatically be more medically relevant as compared to others. (This is similar to the concept number 2, proposed at Trello)
+
+3. Find patterns using co-occurance of words -
+
+Joon has uploaded some R scripts on github with the steps to use it. The script finds the co-occurance of 'n' Two Word pairs. It also lists down common adjectives and adverbs describing these word pairings.
+
+(Pseudo code and Examples to be uploaded shortly)
+
+
+
+### Further Medical Data extraction Ideas :
+
+1. We should look at popular medical websites and extract tweets (understand which tweets to follow) from these websites.
+
+2. Can we find out a good source of medical websites? Can we find a list of Hospital hashtags and get information relevant to hospitals in US? At least the top 50?
+
+3. Also, Data collection to continue throughout the duration of the project.
+
+4. Design consideration - Restrict analysis to high-impact tweets, defined as those with 1 or more retweets.
+
+5. Keep track of flu, at the start of flu season.
+
+
+### Miscellaneous.
+
+1. What are the attributes of a tweet? How do we find the location of origin for the tweet?
+
+“Tapan” to create a task list entry for summarizing the twitter attributes and will work on it,
+
+2. Medical API's, Medical Websites :
+
+Task list entry created. Require more hands to research on these topics.
+
+3.'Number of tweets' attribute - can we use this to filter out irregular users? (Very low or very high tweets)
+
+
+### Action Item :
+
+1. Check out the task list at Trello and assign tasks on which you can help out or which interests you.
+
+2. Also comment on the implementation ideas, Algorithms section and help break down some of them to next steps and approaches.
+
+3. Research on software / algorithms / Analysis is always welcome.
+
+4. Finally Check out the R scripts uploaded on github. Run them to get a feel of executing scripts in R.
+
+
+
+
+
+
 ## Discussion Notes : 5/18/2013
 
 ### Collaboration :
