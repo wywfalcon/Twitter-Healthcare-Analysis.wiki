@@ -1,4 +1,63 @@
-## Conference Minutes (May 22nd):
+## Discussion Notes : 5/25/2013
+### Summary :
+
+1. Data collection is going on very well. A couple of more ideas being explored.
+
+2. An approach for classifying Medical vs Non-Medical is underway. The system will only improve over time.
+
+3. Looking ahead to start working with algorithms / models on Medical Data.
+
+4. Inviting a data scientist during next Saturday’s Global conference to give inputs.
+
+5. Also, inviting members of this project to write to me about models that we can implement to solve goals 2,3,4,5 (Trello). Ideally, would like 2 members to present during next weekend an algorithm / tool / model which we should consider implementing.  
+
+### Data collection Phase:
+
+- Good amount of Data for Hashtags collected (about 1 week 20 MB).
+
+- Data for common words (‘Medical’, ‘Doctor’ ‘Hospital’) collected (1 Week - 50 MB - 1 Million Tweets)
+
+Classification of tweets into Medical vs Non-Medical: (A clustering Analysis)
+
+- Using clustering algorithm (Mallet - Topic Modelling). Refer to Clustering Analysis on Google Drive shared folder. Created 200 themes / topics. Currently 6 of us working to Classify these themes / topics into Medical vs Non-Medical.
+
+- Idea is to classify clusters into Medical or Non-Medical and hence have a large set of tweets classified, which can then be used in a supervised algorithm to classify future tweets.  
+
+
+### Data Collection continued
+
+- Other common words to collect data
+
+(Clinic, Nurse, Cancer, flu, Disease, 911, medicine, fever, surgeon  )  Please  add to this list.
+
+- 1 % live stream data collection and Cleanup.
+
+- Find top Hospital and their Usernames / Hashtags to collect data.
+
+- Find influential medical websites, (These websites might give pointers to collect tweets)
+
+Medical Words Dictionary / Taxonomy :
+
+- Find a good source of all medical terms, disease names, symptom names, hospital names, etc.  
+
+- This will help filter 1% live tweets into useful or non-useful information.
+
+
+
+### Looking forward :
+
+- Algorithms for further challenges
+
+- Inviting a data scientist for next weekend’s conference.
+
+- Also inviting presentations from members on useful algorithms for implementation.
+
+
+Action Items :
+Project is well underway. Lots of tasks described above needs input. Lookup tasks at Trello, and subscribe to tasks. Finally, a call for a short presentation during next weekend. 
+
+
+## Discussion Notes : 5/22/2013
 
 Attendees (Healthcare Twitter 1) : Lorren, Hugo, Rong, Tapan, Chenchal, Pratik
 
