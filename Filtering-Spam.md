@@ -3,7 +3,7 @@ Spam has been a problem since the beginnings of the world wide web. How do we co
 
 ## How it works
 Go to the project folder `Twitter-Healthcare-Analysis\src\Twitter-Filter`
-### Abstract
+### Usage
 Generate topics from the tweets file
 ```
 $ gen_topics.py [downloadedTweetsFile]
@@ -34,7 +34,7 @@ Filtering raw tweets (**make sure the number of tweets from the training set is 
 $ gen_filtered_tweets [newUnfilteredTweetsFile] [trainingFolder] [destinationFolder]
 ```
 
-### Detail
+### Explanation
 1. The program first extract the tweets and dump it into a folder of a master file with all the tweet messages and additionally one file per tweet
 2. It then creates a mallet file which is used for grouping tweets together into topics
 3. The user is then requested to label the tweets by adding a zeroth column of 0 (not spam) and 1 (spam) to `topic_keys.txt` and save the file as `topic_keys_labeled.txt`
