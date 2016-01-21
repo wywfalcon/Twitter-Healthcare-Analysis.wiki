@@ -45,7 +45,7 @@ $ gen_filtered_tweets [newUnfilteredTweetsFile] [trainingFolder] [destinationFol
 9. The resultant matrices are then converted back to a JSON file with the spam removed.
 
 ### Precision and Recall
-This test filters tweet that is English. Please note that scores are worse because the language filter is applied after topic modeling which does not differentiate language when grouping words as topics. To test the positives of filtering, a language detector is used and may have small biases as well.
+This test filters tweets which are in English. Please note that scores are worse because the language filter is applied after topic modeling which does not differentiate language when grouping words as topics. To test the positives of filtering, a language detector is used and may have small biases as well.
 ```
 Sample Size: 1056
 
