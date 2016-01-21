@@ -43,3 +43,21 @@ $ gen_filtered_tweets [newUnfilteredTweetsFile] [trainingFolder] [destinationFol
 6. We repeat the same process with the unfiltered set
 8. The program then uses the matrices from the training set and the generate data from the unfiltered set to predict whether or not each tweet of the unfiltered set is spam.
 9. The resultant matrices are then converted back to a JSON file with the spam removed.
+
+### Precision and Recall
+```
+Sample Size: 1056
+
+Actual Positives: 352
+Actual Negatives: 704
+Selected Positives: 263
+Selected Negatives: 793
+
+True Positives: 178
+False Positives: 85
+True Negatives: 614
+False Negatives: 179
+
+Precision: 178 / (178+85) = 0.6768
+Recall: 178 / (178+179) = 0.4986
+```
