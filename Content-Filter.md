@@ -1,4 +1,4 @@
-# Spam Filter
+# Content Filter
 Spam has been a problem since the beginnings of the world wide web. How do we counter that? How do we know what is spam anyways? One way is to use supervised learning. By labeling some tweets spam or not spam, we can guess if unlabeled tweets are spam or not.
 
 ## How it works
